@@ -1,0 +1,41 @@
+body {
+    background-color: orange;
+}
+h1{
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+form {
+    text-align: center;
+    margin: 20px 0;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 80%;
+    background-color: orange;
+    border: 2px solid black;
+}
+
+th, td {
+    padding: 10px;
+    background-color: orange;
+    border: 2px solid black;
+    text-align: center;
+}
+
+th {
+    background-color: orange;
+    border: 2px solid black;
+}
+
+select, button {
+    margin: 10px;
+    padding: 5px;
+    font-size: 16px;
+    background-color: orange;
+    border: 2px solid black;
+}
